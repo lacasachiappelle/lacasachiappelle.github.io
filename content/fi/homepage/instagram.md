@@ -11,9 +11,6 @@ weight: 3
     {{< instagram DZSHk2JIGf4 >}}
   </div>
   <div class="instagram-col">
-    <div class="instagram-placeholder">
-      <i class="fa-brands fa-instagram placeholder-icon"></i>
-      <p class="placeholder-text">Tulossa pian...</p>
-    </div>
+    {{< instagram DaVfhRnoUtj >}}
   </div>
 </div>
