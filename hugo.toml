@@ -97,13 +97,13 @@ enableEmoji = true
 
     [[params.contacts]]
         label = "CIR"
-        value = "CIR 00407300023"
+        value = "CIR 00407300035"
         url = ""
         icon = "fa fa-id-card"
 
     [[params.contacts]]
         label = "CIN"
-        value = "CIN IT004073C2JUZEAAQR"
+        value = "CIN IT004073B4B5L8FQ3N"
         url = ""
         icon = "fa fa-id-card"
 
